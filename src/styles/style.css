@@ -202,3 +202,96 @@ h1{
 }
 
 /* _______________________________________________________________ */
+
+.section-plan{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;
+    padding: 80px 0px;
+    background-color: var(--color-LottusNight);
+}
+
+.section-plan h2{
+    color: var(--color-light);
+    font-size: var(--font-size-h2);
+    font-weight: 400;
+    font-family: var(--font-title);
+
+}
+
+.container-cards-plan{
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.card-plan{
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    background-color: var(--color-LottusDusk);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.plan-description{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+
+}
+
+.plan-description h3{
+    font-size: var(--font-size-h6);
+    color: var(--color-light);
+    font-family: var(--font-title);
+    font-weight: 400;
+    border-bottom: 1px solid var(--color-light);
+}
+
+.plan-description h4{
+    color: var(--color-light);
+    font-size: var(--font-size-h3);
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+ 
+.plan-description h4 samll ,  .plan-description h4 spam{
+    font-size: var(--font-size-body);
+    font-family: var(--font-size-body);
+}
+
+.plan-description h4 spam{
+    color: var(--color-primary);
+}
+
+.plans-benefits{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.benefits-itens{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.benefits-itens p {
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    color: var(--color-light);
+    font-weight: 400;
+}
+
+.card-plan button{
+    padding: 10px 65px;
+    background-color: var(--color-primary);
+    color: var(--color-light);
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-size: var(--font-size-body);
+    border-radius: 5px;
+}
